@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_TempDomain_Explode
+  m_Shader: {fileID: 4800000, guid: 40a27b802449b714a99ebe4abf5f3ccd, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _AUTOOFFSET2_ON
+  - _DISSOLVECD_MATERIAL
+  - _DISSTEXOFFSECD_MATERIAL
+  - _ISNOISE_OFF
+  - _MASKMODE_MUL
+  - _MASKTEXOFFSECD_MATERIAL
+  - _OFFSECD_MATERIAL
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AddTexture0:
+        m_Texture: {fileID: 2800000, guid: db5af9f2fa77ae849ac9b0b36aa914f0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _AddTexture1:
+        m_Texture: {fileID: 2800000, guid: f265a3ca6b996ff4aa7c9465ed715207, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _AddTexture2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _AlphaTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DissolveTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 9f3c6706eb9b62f40ad971ac74628baf, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskTex:
+        m_Texture: {fileID: 2800000, guid: 501f54d3577b25c46aaf850b7647ef9b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NoiseTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddTex0Alpha: 1
+    - _AlphaCutoff: 0.5
+    - _AutoOffset: 0
+    - _AutoOffset1: 0
+    - _AutoOffset2: 1
+    - _AutoOffset3: 0
+    - _CameraSize: 3.5
+    - _CullMode: 0
+    - _DissTexOffseCD: 0
+    - _Dissolve: 0
+    - _DissolveCD: 0
+    - _DissolveSoft: 0
+    - _EnableExternalAlpha: 0
+    - _Float0: 1
+    - _Float1: 0.2
+    - _IsNoise: 0
+    - _Keyword0: 0
+    - _Keyword1: 0
+    - _MaskMode: 0
+    - _MaskTexOffseCD: 0
+    - _OffseCD: 0
+    - _Stencil_Comp: 8
+    - _Stencil_Pass: 0
+    - _Stencil_Reference: 0
+    - _Tex0Alpha: 1
+    - _Tex0Float: 0.2
+    - _Tex1Alpha: 1
+    - _Tex2Alpha: 0
+    - _ZTestFactor: 0
+    - _ZTestMode: 4
+    - _ZWriteMode: 0
+    m_Colors:
+    - _AddTex0Offset: {r: 0, g: 0, b: 0, a: 0}
+    - _AddTex0ST: {r: 3, g: 3, b: 0.01, a: 0}
+    - _AddTex1Offset: {r: 0, g: 0, b: 0, a: 0}
+    - _AddTex1ST: {r: 3, g: 3, b: 0.01, a: 0}
+    - _AddTex1UV: {r: 1, g: 1, b: 0, a: 0}
+    - _AddTexST: {r: 1, g: 1, b: 0, a: 0}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _DissTexOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Flip: {r: 1, g: 1, b: 1, a: 1}
+    - _MainColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MainOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _MaskColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MaskTexOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _NoiseIntensity: {r: 1, g: 1, b: 0, a: 0}
+    - _NoiseOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Tex0Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Tex1Color: {r: 0.49056602, g: 0.13276786, b: 0, a: 1}
+    - _Tex2Color: {r: 0, g: 0, b: 0, a: 1}
+    - _Vector0: {r: 1, g: 1, b: 0, a: 0}
+  m_BuildTextureStacks: []

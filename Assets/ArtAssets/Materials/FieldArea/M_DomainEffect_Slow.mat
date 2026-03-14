@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_DomainEffect_Slow
+  m_Shader: {fileID: 4800000, guid: f3b8b64f3e1846b4b4df8c34773a0e41, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BorderNoiseTex:
+        m_Texture: {fileID: 2800000, guid: 5da5491b8a3f8e149995349143a57f73, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DrawLineTex:
+        m_Texture: {fileID: 2800000, guid: 5f3c732233f5e294b811de9855fcc53f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ShapeMaskTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - GraidentMaskPow: 1
+    - _AlphaOffset: 0
+    - _BiggerBorderHardEdge: 0.838
+    - _DisturbSpeed: 3.57
+    - _DrawLineTilling: 12
+    - _FloatSpeed: 0.3
+    - _GradientMaskPow: 1
+    - _GradientWidth: 1
+    - _GradientWidthBigger: 3.09
+    - _GradientWidthSmaller: 1.09
+    - _OffsetDirection: 0.861
+    - _OffsetFrequency: 0.561
+    - _OffsetIntensity: 0.626
+    - _OffsetIntensityBigger: 1.289
+    - _OffsetIntensitySmaller: 1.253
+    - _RandomOffset: 0.724
+    - _ShapeFrequency: 0.15
+    - _ShapeIntensity: 1
+    - _SmallerBorderHardEdge: 0.828
+    - _UseBrightColor: 0
+    - _UseFeature: 0
+    m_Colors:
+    - _BorderColorBigger: {r: 0.35220122, g: 0.23937069, b: 0.067560546, a: 0.6313726}
+    - _BorderColorSmaller: {r: 0.08176088, g: 0.047471944, b: 0.026482286, a: 0.29803923}
+    - _DrawLineColor: {r: 0.47843137, g: 0.3489882, b: 0.13333334, a: 0.84313726}
+    - _MainColor: {r: 0.9716981, g: 0.114587024, b: 0.114587024, a: 1}
+    - _ShapeColor: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
