@@ -3,13 +3,27 @@ using UnityEngine.InputSystem;
 
 namespace ClosedPathMeshGeneration.UI
 {
+    [System.Serializable]
+    public class DomainMeshVisualSettings
+    {
+        public Material domainEffectMaterial;
+        public GameObject edgeParticlePrefab;
+        public bool enableEdgeParticles = false;
+        public Material edgeParticleMaterial;
+        public Color edgeParticleStartColor1 = Color.white;
+        public Color edgeParticleStartColor2 = Color.white;
+        public int sortingOrder;
+    }
+
     public class Main : MonoBehaviour
     {
         [SerializeField] private string imageSpriteResourcePath = "UI/DrawPoint";
         [SerializeField] private Vector2 imageSize = new Vector2(24f, 24f);
+        [SerializeField] private DomainMeshVisualSettings domainMeshVisualSettings = new DomainMeshVisualSettings();
 
         private static Main instance;
         private UserDrawHandler userDrawHandler;
+        private MeshGenHandler meshGenHandler;
         private InputAction uiClickAction;
 
         public static Main GetInstance()
@@ -32,10 +46,17 @@ namespace ClosedPathMeshGeneration.UI
         {
             if (userDrawHandler == null)
             {
-                userDrawHandler = new UserDrawHandler(imageSpriteResourcePath, imageSize, uiClickAction);
+                meshGenHandler ??= new MeshGenHandler(transform, domainMeshVisualSettings);
+                userDrawHandler = new UserDrawHandler(imageSpriteResourcePath, imageSize, uiClickAction, meshGenHandler);
             }
 
             return userDrawHandler;
+        }
+
+        public MeshGenHandler GetMeshGenHandler()
+        {
+            meshGenHandler ??= new MeshGenHandler(transform, domainMeshVisualSettings);
+            return meshGenHandler;
         }
 
         private void Awake()
@@ -49,7 +70,8 @@ namespace ClosedPathMeshGeneration.UI
 
             instance = this;
             uiClickAction = ResolveUIClickAction();
-            userDrawHandler = new UserDrawHandler(imageSpriteResourcePath, imageSize, uiClickAction);
+            meshGenHandler = new MeshGenHandler(transform, domainMeshVisualSettings);
+            userDrawHandler = new UserDrawHandler(imageSpriteResourcePath, imageSize, uiClickAction, meshGenHandler);
         }
 
         private void Update()

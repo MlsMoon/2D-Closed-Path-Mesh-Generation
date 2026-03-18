@@ -52,7 +52,7 @@ Shader "LyShader/MetroTD/FieldArea"
 		Pass
 		{
 			Name "Sprite Lit"
-			Tags { "LightMode"="Universal2D" }
+			Tags { "LightMode"="UniversalForward" }
 
 			Blend SrcAlpha OneMinusSrcAlpha, One OneMinusSrcAlpha
 			ZTest LEqual

@@ -1,4 +1,4 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using UnityEngine;
 
 #if UNITY_EDITOR
@@ -22,11 +22,11 @@ namespace Systems.DomainPaintSystem
 
         private DomainMeshDataContainer _dataContainer;
 
-        [Header("Debug Switches")] public bool drawNodes = false;
-        public bool drawNodeLabels = false;
-        public bool drawEdges = false;
-        public bool drawEdgeLabels = false;
-        public bool drawFaces = false;
+        [Header("Debug Switches")] public bool drawNodes = true;
+        public bool drawNodeLabels = true;
+        public bool drawEdges = true;
+        public bool drawEdgeLabels = true;
+        public bool drawFaces = true;
 
         [Header("Style")] public float nodeSize = 0.06f;
         public float edgeThickness = 3f;

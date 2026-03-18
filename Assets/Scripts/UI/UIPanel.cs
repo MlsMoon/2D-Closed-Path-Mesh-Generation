@@ -7,6 +7,7 @@ namespace ClosedPathMeshGeneration.UI
     {
         [SerializeField] private Button startDrawButton;
         [SerializeField] private Button endDrawButton;
+        [SerializeField] private Button clearDrawButton;
 
         private void Awake()
         {
@@ -18,6 +19,11 @@ namespace ClosedPathMeshGeneration.UI
             if (endDrawButton != null)
             {
                 endDrawButton.onClick.AddListener(OnEndDrawClicked);
+            }
+
+            if (clearDrawButton != null)
+            {
+                clearDrawButton.onClick.AddListener(OnClearDrawClicked);
             }
         }
 
@@ -31,6 +37,11 @@ namespace ClosedPathMeshGeneration.UI
             if (endDrawButton != null)
             {
                 endDrawButton.onClick.RemoveListener(OnEndDrawClicked);
+            }
+
+            if (clearDrawButton != null)
+            {
+                clearDrawButton.onClick.RemoveListener(OnClearDrawClicked);
             }
         }
 
@@ -56,6 +67,18 @@ namespace ClosedPathMeshGeneration.UI
             }
 
             main.GetUserDrawHandler().EndDraw();
+        }
+
+        private void OnClearDrawClicked()
+        {
+            Main main = Main.GetInstance();
+            if (main == null)
+            {
+                Debug.LogError("UIPanel: Main instance is not found.");
+                return;
+            }
+
+            main.GetUserDrawHandler().ClearDraw();
         }
     }
 }

@@ -104,7 +104,7 @@ Shader /*ase_name*/ "LyShader/MetroTD/DomainEffect" /*end*/
             Name "Sprite Lit"
             Tags
             {
-                "LightMode" = "Universal2D"
+                "LightMode" = "UniversalForward"
                 "RenderType" = "Transparent"
                 "Queue" = "Transparent"
             }
